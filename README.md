@@ -68,5 +68,5 @@
 ---
 
 <div align="center">
-  <sub>via54Lab Brand Identity System v4.0 · S1 Optical Mark × L1 Scalable Automation Lab × 3D Porcelain Oracle</sub>
+  <sub>via54Lab Brand Identity System v5.0 · A1 Optical Mark × Integrated via54Lab × 3D Porcelain Oracle</sub>
 </div>
