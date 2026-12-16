@@ -67,6 +67,22 @@
 
 ---
 
+### 🌐 via54Lab Studio · Sovereign AI Matrix & Engineering Blog
+
+- **Studio Portal & Demand Router / 工作室总入口与需求路由**：[via54.net/index/](https://via54.net/index/)
+- **Enterprise Solutions & 4-Layer Architecture / 企业级方案与四层架构**：[Solutions Matrix](https://via54.net/index/solutions.html) · [System Architecture](https://via54.net/index/architecture.html)
+- **Syndication & AI Discovery / 订阅与机器索引**：[Engineering Blog Hub](https://via54.net/index/blog/) · [RSS 2.0 Feed](https://via54.net/index/blog/rss.xml) · [`llms.txt`](https://via54.net/llms.txt)
+
+| Flagship Repo | Category | Innovation & Architecture Comparison Blog | Live Portal |
+| :--- | :--- | :--- | :--- |
+| [`via54SciForge`](https://github.com/veawho/via54SciForge) | AI Agents & Science | [via54SciForge vs Elicit, Consensus & AI-Scientist-v2: Deterministic 7-Pillar Autonomous Science](https://via54.net/index/blog/sciforge-vs-elicit-consensus-ai-scientist.html) | [via54.net/sciforge/](https://via54.net/sciforge/) |
+| [`via54SocialROI`](https://github.com/veawho/via54SocialROI) | GEO & Growth | [via54SocialROI vs Chanmama, Huitun & Traditional SEO: Probabilistic P10/P90 Attribution & 6-Layer All-EO](https://via54.net/index/blog/socialroi-vs-chanmama-huitun-traditional-seo.html) | [via54.net/socialroi/](https://via54.net/socialroi/) |
+| [`via54MedSlide`](https://github.com/veawho/via54MedSlide) · [`via54Design`](https://github.com/veawho/via54Design) | Engineering & Architecture | [via54MedSlide & via54Design vs Gamma, Tome & Canva AI: Compile-Grade 0px Typography & Pure Go Speed](https://via54.net/index/blog/medslide-design-vs-gamma-tome-canva.html) | [via54.net/medslide/](https://via54.net/medslide/) |
+| [`via54Lab (veawho)`](https://github.com/veawho) | Engineering & Architecture | [via54Lab 4-Layer Enterprise LLM Refactoring & Dual-Engine Activation vs Raw ChatGPT / DeepSeek API Wrappers](https://via54.net/index/blog/enterprise-4-layer-llm-vs-raw-chatgpt-api.html) | [via54.net/index/architecture.html](https://via54.net/index/architecture.html) |
+| [`via54Download`](https://github.com/veawho/via54Download) · [`via54Larkgroups`](https://github.com/veawho/via54Larkgroups) | Local-First Tools | [via54Download & via54Larkgroups vs IDM, Aria2 & Cloud-Only Sync: Sovereign Local-First Capture & Corpus Archival](https://via54.net/index/blog/via54download-larkgroups-vs-idm-aria2-cloud-sync.html) | [via54.net/index/solutions.html](https://via54.net/index/solutions.html) |
+
+---
+
 <div align="center">
   <sub>via54Lab Brand Identity System v5.0 · A1 Optical Mark × Integrated via54Lab × 3D Porcelain Oracle</sub>
 </div>
