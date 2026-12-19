@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-lockup-horizontal-dark.svg?v=70" />
-    <img src="./assets/via54lab-lockup-horizontal.svg?v=70" width="440" alt="via54Lab · Scalable Automation Lab" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-mark-dark.svg?v=71" />
+    <img src="./assets/via54lab-mark.svg?v=71" height="96" alt="54" />
   </picture>
   <br /><br />
   <img src="./assets/oracle3d-cosmic-orb.gif" width="128" height="128" alt="via54Lab 3D Oracle" />
@@ -99,3 +99,15 @@
 <tr><td align="center" width="120"><a href="https://github.com/veawho/via54Idea"><img src="./assets/icons_v61/via54Idea.png" width="44" height="44" alt="via54Idea"/><br/><sub><b>via54Idea</b></sub></a></td><td align="center" width="120"><a href="https://github.com/veawho/via54Larkfix"><img src="./assets/icons_v61/via54Larkfix.png" width="44" height="44" alt="via54Larkfix"/><br/><sub><b>via54Larkfix</b></sub></a></td><td align="center" width="120"><a href="https://github.com/veawho/Notebook"><img src="./assets/icons_v61/Notebook.png" width="44" height="44" alt="Notebook"/><br/><sub><b>Notebook</b></sub></a></td><td align="center" width="120"><a href="https://via54.net/index/"><img src="./assets/icons_v61/via54Portal.png" width="44" height="44" alt="via54.net"/><br/><sub><b>via54.net</b></sub></a></td></tr>
 </table>
 <!-- via54Lab-ecosystem-v61:end -->
+
+<!-- via54Lab-brand-footer:start -->
+<br/>
+---
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-lockup-horizontal-dark.svg?v=71" />
+    <img src="./assets/via54lab-lockup-horizontal.svg?v=71" alt="via54Lab · Scalable Automation Lab" height="30" />
+  </picture>
+  <p><sub><a href="https://via54.net/index/">via54Lab · Scalable Automation Lab</a> · Brand Protocol v7.1 (D4)</sub></p>
+</div>
+<!-- via54Lab-brand-footer:end -->
