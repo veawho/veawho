@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-lockup-horizontal-dark.svg" />
-    <img src="./assets/via54lab-lockup-horizontal.svg" width="440" alt="via54Lab · Scalable Automation Lab" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-lockup-horizontal-dark.svg?v=70" />
+    <img src="./assets/via54lab-lockup-horizontal.svg?v=70" width="440" alt="via54Lab · Scalable Automation Lab" />
   </picture>
   <br /><br />
   <img src="./assets/oracle3d-cosmic-orb.gif" width="128" height="128" alt="via54Lab 3D Oracle" />
