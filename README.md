@@ -100,6 +100,18 @@
 </table>
 <!-- via54Lab-ecosystem-v61:end -->
 
+### 📦 Lifecycle Notes (Master Plan v1.2.1 · 3-Tier Approved)
+
+- **Canonical Skills SSOT**: [`via54Skills`](https://github.com/veawho/via54Skills) (14 standardized `skills/<slug>/SKILL.md` skills compliant with AAIF/agentskills.io).
+- **Consolidated / Archived Read-Only Repositories (Zero Deletions)**:
+  - `via54Report` → absorbed into [`via54Plugin`](https://github.com/veawho/via54Plugin) (`via54lab_report`)
+  - `via54GitHub` → distilled into [`via54Skills/via54-git-sovereignty`](https://github.com/veawho/via54Skills)
+  - `via54Larkfix` → distilled into [`via54Skills/via54-feishu`](https://github.com/veawho/via54Skills) (`via54Larkgroups` remains active)
+  - `via54Hermes` → distilled into [`via54Skills/via54-hermes-pitfalls`](https://github.com/veawho/via54Skills)
+  - `Notebook` & `via54Idea` → notes migrated into `via54MindNote/archive/imported-notes/`
+  - `tma-online-table` → archived static deliverable (GitHub Pages remains live)
+  - `via54home` & `via54GitSync` (private Gitea) → consolidated into `via54hub` & `via54Infra/gitsync/`
+
 <!-- via54Lab-brand-footer:start -->
 <br/>
 ---
