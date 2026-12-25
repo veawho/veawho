@@ -8,11 +8,12 @@
   <h3>Scalable Automation Lab · 可扩展智能自动化实验室</h3>
   <p><i>Tools That Outlast Platforms · Sovereign AI Agents, Evidence-Based Science &amp; Local-First Engineering</i></p>
   <p>
-    <a href="https://via54.net/"><b>🌐 via54.net</b></a> ·
+    <a href="https://via54.net/index/"><b>🌐 via54.net</b></a> ·
     <a href="https://via54.net/sciforge/"><b>via54SciForge</b></a> ·
     <a href="https://via54.net/socialroi/"><b>via54SocialROI</b></a> ·
-    <a href="https://veawho.github.io/via54Skills/"><b>via54Skills</b></a> ·
-    <a href="https://veawho.github.io/via54Design/"><b>via54Design</b></a>
+    <a href="https://via54.net/medslide/"><b>via54MedSlide</b></a> ·
+    <a href="https://via54.net/mcp"><b>🔌 MCP Index</b></a> ·
+    <a href="https://via54.net/index/services.html?utm_source=github&amp;utm_medium=profile"><b>🛠️ Custom AI Services</b></a>
   </p>
 </div>
 
@@ -69,9 +70,9 @@
 
 ### 🌐 via54Lab Studio · Sovereign AI Matrix & Engineering Blog
 
-- **Studio Portal & Demand Router / 工作室总入口与需求路由**：[via54.net/index/](https://via54.net/index/)
+- **Studio Portal & Custom Services / 工作室总入口与定制开发**：[via54.net/index/](https://via54.net/index/) · [Custom AI Services & 30s Estimator](https://via54.net/index/services.html?utm_source=github&utm_medium=profile)
 - **Enterprise Solutions & 4-Layer Architecture / 企业级方案与四层架构**：[Solutions Matrix](https://via54.net/index/solutions.html) · [System Architecture](https://via54.net/index/architecture.html)
-- **Syndication & AI Discovery / 订阅与机器索引**：[Engineering Blog Hub](https://via54.net/index/blog/) · [RSS 2.0 Feed](https://via54.net/index/blog/rss.xml) · [`llms.txt`](https://via54.net/llms.txt)
+- **Syndication & AI Discovery / 订阅与机器索引**：[Engineering Blog Hub](https://via54.net/index/blog/) · [RSS 2.0 Feed](https://via54.net/index/blog/rss.xml) · [`llms.txt`](https://via54.net/llms.txt) · [`/mcp`](https://via54.net/mcp) · [`/openapi.json`](https://via54.net/openapi.json)
 
 | Flagship Repo | Category | Innovation & Architecture Comparison Blog | Live Portal |
 | :--- | :--- | :--- | :--- |
@@ -80,6 +81,7 @@
 | [`via54MedSlide`](https://github.com/veawho/via54MedSlide) · [`via54Design`](https://github.com/veawho/via54Design) | Engineering & Architecture | [via54MedSlide & via54Design vs Gamma, Tome & Canva AI: Compile-Grade 0px Typography & Pure Go Speed](https://via54.net/index/blog/medslide-design-vs-gamma-tome-canva.html) | [via54.net/medslide/](https://via54.net/medslide/) |
 | [`via54Lab (veawho)`](https://github.com/veawho) | Engineering & Architecture | [via54Lab 4-Layer Enterprise LLM Refactoring & Dual-Engine Activation vs Raw ChatGPT / DeepSeek API Wrappers](https://via54.net/index/blog/enterprise-4-layer-llm-vs-raw-chatgpt-api.html) | [via54.net/index/architecture.html](https://via54.net/index/architecture.html) |
 | [`via54Download`](https://github.com/veawho/via54Download) · [`via54Larkgroups`](https://github.com/veawho/via54Larkgroups) | Local-First Tools | [via54Download & via54Larkgroups vs IDM, Aria2 & Cloud-Only Sync: Sovereign Local-First Capture & Corpus Archival](https://via54.net/index/blog/via54download-larkgroups-vs-idm-aria2-cloud-sync.html) | [via54.net/index/solutions.html](https://via54.net/index/solutions.html) |
+| [`via54Askpass`](https://github.com/veawho/via54Askpass) · [`via54Skills`](https://github.com/veawho/via54Skills) | Sovereign Mesh & Security | [5-Node Sovereign AI Mesh, Single-Channel Askpass Isolation & AAIF 14-Skill Governance vs Cloud-Only Platforms](https://via54.net/index/blog/sovereign-5-node-ai-mesh-askpass-aaif-skills.html) | [via54.net/mcp](https://via54.net/mcp) |
 
 ---
 
