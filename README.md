@@ -125,3 +125,19 @@
   <p><sub><a href="https://via54.net/index/">via54Lab · Scalable Automation Lab</a> · Brand Protocol v7.1 (D4)</sub></p>
 </div>
 <!-- via54Lab-brand-footer:end -->
+<!-- via54-helm-suite-map -->
+## 🧭 via54Helm（纬舵）全域增长与 GEO 生态矩阵
+
+| 仓库 | 定位 | 开放范围 |
+|---|---|---|
+| **[via54Helm](https://github.com/veawho/via54Helm)** | 纬舵总控台（Go BFF + 模块总线 + RBAC + BYOK LLM + 自由拼装看板） | 🌐 Open-Core |
+| **[via54HelmStudio](https://github.com/veawho/via54HelmStudio)** | 14 平台 Markdown 创作/预览/分发适配器 + Chrome MV3 扩展 | 🌐 Open-Core |
+| **[via54HelmPulse](https://github.com/veawho/via54HelmPulse)** | 零凭据独立站埋点 SDK (pulse.js) + 短链/QR + 电商 Webhook + 线索 CRM | 🌐 Open-Core |
+| **[via54SocialROI](https://github.com/veawho/via54SocialROI)** | 全域社媒 ROI 演示沙盒与 MCP 接口（Open-Core） | 🌐 Open-Core |
+| via54MCG / via54HelmGEO / via54SocialROIPro / via54Crawler | 核心媒体传播心理学算法核、26+16 AI 引擎 GEO 探针、蒙特卡洛财务精算与私有采集核 | 🔒 Private Core IP |
+
+<!-- via54-license-policy -->
+## License / 许可协议
+
+- **License**: `LicenseRef-via54Lab-SAL-Permissive-NoClaudeCode-1.0` — **via54Lab 源码可用宽松协议 v1.0（禁止 Claude Code / Anthropic）**（详见 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE)）
+- **Explicit Exclusion**: 本仓库明文禁止 **Anthropic, PBC**、**Claude Code**（CLI / IDE / Cloud / SDK）及任何 Anthropic 爬虫/模型（`ClaudeBot` / `Claude-SearchBot` / `Claude-Web` / `Claude-User` / `anthropic-ai`）读取、索引、修改、提交或用于训练；违者授权立即自动终止。
