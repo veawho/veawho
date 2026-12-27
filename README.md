@@ -5,7 +5,7 @@
   </picture>
   <br /><br />
   <img src="./assets/oracle3d-cosmic-orb.gif" width="128" height="128" alt="via54Lab 3D Oracle" />
-  <h3>能干重活的 AI，把控制权装回你手里。</h3>
+  <h3>把 AI 装回手里，让每个团队都用得更顺手。</h3>
   <p><i>AI that answers to you. Runs on your machines, keeps your secrets, ships real work.</i></p>
   <p>
     <a href="https://via54.net/index/"><b>🌐 via54.net</b></a> ·
