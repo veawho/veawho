@@ -5,8 +5,8 @@
   </picture>
   <br /><br />
   <img src="./assets/oracle3d-cosmic-orb.gif" width="128" height="128" alt="via54Lab 3D Oracle" />
-  <h3>Scalable Automation Lab · 可扩展智能自动化实验室</h3>
-  <p><i>Tools That Outlast Platforms · Sovereign AI Agents, Evidence-Based Science &amp; Local-First Engineering</i></p>
+  <h3>能干重活的 AI，把控制权装回你手里。</h3>
+  <p><i>AI that answers to you. Runs on your machines, keeps your secrets, ships real work.</i></p>
   <p>
     <a href="https://via54.net/index/"><b>🌐 via54.net</b></a> ·
     <a href="https://via54.net/sciforge/"><b>via54SciForge</b></a> ·
