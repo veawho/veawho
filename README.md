@@ -4,7 +4,7 @@
     <img src="./assets/via54lab-mark.svg?v=71" height="96" alt="54" />
   </picture>
   <br /><br />
-  <img src="./assets/oracle3d-cosmic-orb.gif" width="128" height="128" alt="via54Lab 3D Oracle" />
+  <img src="./assets/oracle-v2-aurora.png?v=72" width="128" height="128" alt="via54Lab Oracle v2" />
   <h3>把 AI 装回手里，让每个团队都用得更顺手。</h3>
   <p><i>AI that answers to you. Runs on your machines, keeps your secrets, ships real work.</i></p>
   <p>
@@ -86,7 +86,7 @@
 ---
 
 <div align="center">
-  <sub>via54Lab Brand Identity System v5.0 · A1 Optical Mark × Integrated via54Lab × 3D Porcelain Oracle</sub>
+  <sub>via54Lab Brand Identity System v7.1 · D4 Arch-Cut Master (/// via · 54 · LAB) × Oracle v2</sub>
 </div>
 
 <!-- via54Lab-ecosystem-v61:start -->
